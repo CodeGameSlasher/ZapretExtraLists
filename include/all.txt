@@ -91,6 +91,8 @@ kali.org
 kh1.vpnjantit.com
 kh2.vpnjantit.com
 libretube.dev
+librewolf.dev
+librewolf.net
 modrinth.com
 one.one.one
 one.one.one.one

@@ -1,2 +1,4 @@
 libretube.dev
+librewolf.dev
+librewolf.net
 openlogi.org
