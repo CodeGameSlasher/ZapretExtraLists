@@ -19,6 +19,7 @@ jetbrains.com
 langchain.com
 letsencrypt.org
 mingw-w64.org
+mlua.rs
 msys2.org
 odin-lang.org
 pythonhosted.org

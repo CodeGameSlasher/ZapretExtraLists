@@ -94,6 +94,7 @@ mingw-w64.org
 mirror.msys2.org
 mirror.pyratelan.org
 mirror.truenetwork.ru
+mlua.rs
 mods.windhawk.net
 mohistmc.com
 mozilla.org
