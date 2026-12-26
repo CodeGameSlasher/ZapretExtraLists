@@ -136,6 +136,7 @@ schemastore.org
 services.warframe.com
 setup.rbxcdn.com
 shuttle.dev
+startpage.com
 static.2ip.io
 static.2ip.ru
 static.crates.io
